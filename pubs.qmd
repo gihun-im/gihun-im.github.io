@@ -18,7 +18,7 @@ format:
 
 ## 2026
 
-**Im, G.**, Case, A. S., Bae, I., Ji, S., Tang, Y., & Zhang, Y. (in press). User engagement with ChatGPT for mental health support: A mixed-method meta-analysis. *Professional Psychology: Research and Practice*.
+**Im, G.**, Case, A. S., Bae, I., Ji, S., Tang, Y., & Zhang, Y. (in press). User engagement with ChatGPT for mental health support: A mixed-method meta-analysis. *Professional Psychology: Research and Practice*. <https://doi.org/10.1037/pro0000721>
 
 Kim, I., **Im, G.**, Min, Y., & Ding, R. (2026). Greater mental health use and concern about generative AI among college students with anxiety-depression. *Journal of American College Health*. Advance online publication. <https://doi.org/10.1080/07448481.2026.2750845>
 
