@@ -20,6 +20,19 @@
 
 
 
+<div class="callout callout-style-simple callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Publication Alert!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This paper was accepted in <em>Professional Psychology: Research &amp; Practice</em> as part of the special issue on generative AI.</p>
+</div>
+</div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://gihun-im.github.io/projects/chatgpt_metaanalysis/chatgpt.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
@@ -29,7 +42,22 @@
 <p>Previous studies on mental health chatbots have primarily relied on experimental settings focusing on symptom change, failing to capture users’ lived experiences with ongoing, unstructured interactions. Existing reviews also predate recent advances in human-like conversation and often conflate clinically supervised bots with general-purpose systems.</p>
 <p>This systematic review utilizes a mixed-method meta-analysis (<a href="https://doi.org/10.1037/met0000675">Levitt, 2024</a>)<sup>2</sup> following PRISMA guidelines to prioritize diverse lived experiences. We are synthesizing quantitative and qualitative findings to determine how users describe their support experiences, identify influential features of ChatGPT, assess perceived benefits and risks, and evaluate reported psychological outcomes.</p>
 <p>Results will help psychologists understand how ChatGPT shapes help-seeking behaviors, contribute to responsible governance, and move future research beyond clinical pilot studies to capture the reality of unstructured AI use.</p>
-<p><span style="color: #FFD479;">We have been invited to submit this work to the special issue of <em>Professional Psychology: Research &amp; Practice</em>.</span></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Related Works
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Im, G.</strong>, Case, A. S., Bae, I., Ji, S., Tang, Y., &amp; Zhang, Y. (in press). User engagement with ChatGPT for mental health support: A mixed methods meta-analysis. <em>Professional Psychology: Research &amp; Practice</em>.</li>
+<li><strong>Im, G.</strong>, Case, A. S., Bae, I., Ji, S., Tang, Y., &amp; Zhang, Y. (2026, August 6–8). <em>User engagement with ChatGPT for mental health support: A mixed methods meta-analysis</em> [Poster presentation]. APA 2026 Convention, Washington, DC, United States.</li>
+</ul>
+</div>
+</div>
 
 
 
@@ -38,7 +66,7 @@
 
 <ol>
 <li id="fn1"><p>American Psychological Association. (2025). <em>APA health advisory on the use of generative AI chatbots and wellness applications for mental health</em>.↩︎</p></li>
-<li id="fn2"><p>Levitt, H. M. (2024). How to conduct an integrative mixed methods meta-analysis: A tutorial for the systematic review of quantitative and qualitative evidence. <em>Psychological Methods</em>. Advance online publication.↩︎</p></li>
+<li id="fn2"><p>Levitt, H. M. (2024). How to conduct an integrative mixed methods meta-analysis: A tutorial for the systematic review of quantitative and qualitative evidence. <em>Psychological Methods</em>, <em>31</em>(5), 999–1014.↩︎</p></li>
 </ol>
 </section></div> ]]></description>
   <category>ChatGPT</category>
@@ -76,7 +104,7 @@ Publication Alert!
 <p>This project began as the final paper for PSQF:7465 Issues &amp; Ethics in Professional Psychology in Fall 2025. During that work, I noticed the lack of clear and ethically grounded strategies for addressing clients’ use of generative artificial intelligence (genAI) in therapy settings. Although clients increasingly turn to tools such as ChatGPT for emotional support, professional guidance for psychologists remains limited. This gap motivated a conceptual paper that examines how psychologists might approach this emerging issue in a thoughtful and ethically responsible way.</p>
 <p>To explore how psychologists can respond to these situations, the paper applies the <strong>Primary Risk Management Model (PRMM)</strong> proposed by <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fa0026212">Crowley and Gottlieb (2012)</a><sup>1</sup>. PRMM emphasizes proactive awareness and prevention rather than reacting to harm after it occurs. By applying this model to genAI-related scenarios, the project illustrates how psychologists can anticipate potential risks, monitor emerging concerns, and respond with greater ethical awareness when clients integrate AI tools into their coping practices.</p>
 <p>The paper concludes by discussing implications for professional training, policy development, and future empirical research on the role of generative AI in mental health care.</p>
-<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -87,7 +115,7 @@ Related Works
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Im, G.</strong> (2026). Ethical risk prevention in client generative artificial intelligence (genAI) use: Applying the primary risk-management model. <em>American Psychologist</em>. Advance online publication. <a href="https://doi.org/10.1037/amp0001731" class="uri">https://doi.org/10.1037/amp0001731</a></li>
+<li><strong>Im, G.</strong> (2026). Ethical risk prevention in client generative artificial intelligence (genAI) use: Applying the primary risk-management model. <em>American Psychologist</em>, <em>81</em>(7), 1048–1059. <a href="https://doi.org/10.1037/amp0001731" class="uri">https://doi.org/10.1037/amp0001731</a></li>
 <li><strong>Im, G.</strong> (2026, August 6–8). <em>Ethical risk prevention in client generative AI use: Applying the primary risk-management model</em> [Poster presentation]. APA 2026 Convention, Washington, DC, United States.</li>
 </ul>
 </div>
@@ -176,7 +204,22 @@ Award Alert!
 <p>LGBTQ+ teachers often act as advocates and visible role models for LGBTQ+ students, yet they continue to face marginalization within heteronormative school systems. Many experience hostility rooted in identity-based stigma and must constantly balance their professional responsibilities with the concealment or negotiation of stigmatized aspects of themselves. Although existing research has emphasized these difficulties and called for institutional support, inclusive training, and safer school climates, most scholarship has emerged from Western, predominantly White contexts, limiting its cross-cultural applicability.</p>
 <p>In South Korea, teaching is regarded as a respected and stable government profession deeply influenced by Confucian values, attracting many LGBTQ+ individuals seeking social legitimacy and financial security. Yet for queer teachers, this respectability often clashes with the silence surrounding LGBTQ+ identities in schools. The tension between public prestige and personal erasure remains poorly understood. Moreover, existing studies tend to frame LGBTQ+ teachers primarily as victims of oppression, paying less attention to their coping strategies, acts of resistance, and sources of community support. The predominant use of interview-based methods also constrains how deeply scholars can access the lived realities of these educators under systemic constraints.</p>
 <p>To address these limitations, I will conduct a qualitative photovoice study with approximately 8 members of <a href="https://www.instagram.com/qtq_rainbow/">QTQ</a> (Queer Teachers with Queers) a peer support network for LGBTQ+ educators in South Korea. Photovoice, which integrates photography with narrative reflection, will allow participants to document their experiences and engage in group discussions that foster collective meaning-making. Using the PHOTO framework (<a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2F1099-9809.10.3.302">Graziano, 2004</a><sup>1</sup>; <a href="https://www.tandfonline.com/doi/abs/10.1300/J082v51n01_07">Hussey, 2006</a><sup>2</sup>), I will facilitate group interviews and, with consent, curate participants’ photographs on Padlet in collaboration with QTQ for public exhibition.</p>
-<p>This study aims to generate culturally situated insights into the professional and personal lives of LGBTQ+ teachers in South Korea. By centering their agency and resilience, it seeks to move beyond deficit-oriented perspectives and highlight how these educators draw upon community networks and creative strategies to sustain themselves. The findings are expected to inform inclusive educational policy, teacher training, and institutional support systems. Ultimately, by amplifying teachers’ own voices, this research will contribute to a more nuanced understanding of both the struggles and strengths of LGBTQ+ educators working in non-Western school contexts.</p>
+<p>This study aims to generate culturally situated insights into the professional and personal lives of LGBTQ+ teachers in South Korea. By centering their agency and support, it seeks to move beyond deficit-oriented perspectives and highlight how these educators draw upon community networks and creative strategies to sustain themselves. The findings are expected to inform inclusive educational policy, teacher training, and institutional support systems. Ultimately, by amplifying teachers’ own voices, this research will contribute to a more nuanced understanding of both the struggles and strengths of LGBTQ+ educators working in non-Western school contexts.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Related Works
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Im, G.</strong>, Jun, E., Yoon, H., &amp; Case, A. S. (2027, April 14–18). <em>LGBTQ+ educators in South Korea: A photovoice study on marginalization, support, and advocacy</em> [Poster presentation]. 2027 AERA Annual Meeting, Toronto, ON, Canada.</li>
+</ul>
+</div>
+</div>
 
 
 

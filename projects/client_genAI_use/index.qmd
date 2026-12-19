@@ -33,11 +33,11 @@ To explore how psychologists can respond to these situations, the paper applies 
 
 The paper concludes by discussing implications for professional training, policy development, and future empirical research on the role of generative AI in mental health care.
 
-::: {.callout-note appearance = "simple"}
+::: {.callout-note appearance = "default"}
 
 ## Related Works
 
-- **Im, G.** (2026). Ethical risk prevention in client generative artificial intelligence (genAI) use: Applying the primary risk-management model. *American Psychologist*. Advance online publication. <https://doi.org/10.1037/amp0001731>
+- **Im, G.** (2026). Ethical risk prevention in client generative artificial intelligence (genAI) use: Applying the primary risk-management model. *American Psychologist*, *81*(7), 1048–1059. <https://doi.org/10.1037/amp0001731>
 - **Im, G.** (2026, August 6–8). *Ethical risk prevention in client generative AI use: Applying the primary risk-management model* \[Poster presentation\]. APA 2026 Convention, Washington, DC, United States.
 
 :::
