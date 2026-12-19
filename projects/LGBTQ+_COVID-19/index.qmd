@@ -11,7 +11,7 @@ categories:
   - LGBTQ+
   - Minority Stress
 format: html
-editor: visual
+editor: source
 ---
 
 ::: {.callout-important appearance = "simple"}

@@ -10,7 +10,7 @@ categories:
   - Bereavement
   - LGBTQ+
 format: html
-editor: visual
+editor: source
 filters:
   - highlight-text
 ---
@@ -29,6 +29,6 @@ We followed [PRISMA guidelines](https://www.prisma-statement.org) and screened 1
 
 ## Related Works
 
--   Kim, J., Kang, S., **Im, G.**, & Kim, M. (2025, August 7–9). *A decade later: Revisiting LGBTQ+ partner loss and bereavement in the post-same-sex marriage era* \[Poster presentation\]. APA 2025 Convention, Denver, CO, United States.
+- Kim, J., Kang, S., **Im, G.**, & Kim, M. (2025, August 7–9). *A decade later: Revisiting LGBTQ+ partner loss and bereavement in the post-same-sex marriage era* \[Poster presentation\]. APA 2025 Convention, Denver, CO, United States.
 
 :::

@@ -10,7 +10,7 @@ categories:
   - CBO
   - CSP
 format: html
-editor: visual
+editor: source
 filters:
   - highlight-text
 ---
@@ -19,7 +19,7 @@ filters:
 
 ## Award Alert!
 
-This project was awarded the Small Research Grant by the Spencer Foundation in 2020.
+This project was awarded the **Small Research Grant** by the Spencer Foundation in 2020.
 
 :::
 

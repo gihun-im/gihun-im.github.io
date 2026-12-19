@@ -10,7 +10,7 @@ categories:
   - LGBTQ+
   - Photovoice
 format: html
-editor: visual
+editor: source
 ---
 
 ::: {.callout-important appearance = "simple"}
@@ -35,7 +35,7 @@ To address these limitations, I will conduct a qualitative photovoice study with
 
 This study aims to generate culturally situated insights into the professional and personal lives of LGBTQ+ teachers in South Korea. By centering their agency and support, it seeks to move beyond deficit-oriented perspectives and highlight how these educators draw upon community networks and creative strategies to sustain themselves. The findings are expected to inform inclusive educational policy, teacher training, and institutional support systems. Ultimately, by amplifying teachers’ own voices, this research will contribute to a more nuanced understanding of both the struggles and strengths of LGBTQ+ educators working in non-Western school contexts.
 
-::: {.callout-important appearance = "default"}
+::: {.callout-note appearance = "default"}
 
 ## Related Works
 

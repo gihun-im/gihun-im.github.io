@@ -10,7 +10,7 @@ categories:
   - ChatGPT
   - GenAI
 format: html
-editor: visual
+editor: source
 filters:
   - highlight-text
 ---
@@ -37,7 +37,7 @@ This systematic review utilizes a mixed-method meta-analysis ([Levitt, 2024](htt
 
 Results will help psychologists understand how ChatGPT shapes help-seeking behaviors, contribute to responsible governance, and move future research beyond clinical pilot studies to capture the reality of unstructured AI use.
 
-::: {.callout-note appearance = "default"}
+::: {.callout-note appearance = "simple"}
 
 ## Related Works
 

@@ -10,7 +10,7 @@ categories:
   - AI Ethics
   - GenAI
 format: html
-editor: visual
+editor: source
 filters:
   - highlight-text
 ---
@@ -33,7 +33,7 @@ To explore how psychologists can respond to these situations, the paper applies 
 
 The paper concludes by discussing implications for professional training, policy development, and future empirical research on the role of generative AI in mental health care.
 
-::: {.callout-note appearance = "default"}
+::: {.callout-note appearance = "simple"}
 
 ## Related Works
 
