@@ -51,3 +51,12 @@
   image-alt: "내담자의 생성형 AI 활용에 대한 윤리적 위험관리"
   path: "../projects/client_genAI_use/index.html"
   categories: [AI Ethics, GenAI]
+
+- title: "미국 상담심리학 박사과정 유학생의 사회정의 옹호 참여 결정요인 탐색"
+  author: "Ongoing"
+  date: "2026-12"
+  description: "In collaboration with Division 17 SAS"
+  image: "../projects/advocacy_decisions/advocacy.jpg"
+  image-alt: "미국 상담심리학 박사과정 유학생의 사회정의 옹호 참여 결정요인 탐색"
+  path: "../projects/advocacy_decisions/index.html"
+  categories: [Advocacy, Immigrant]

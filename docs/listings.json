@@ -1,11 +1,8 @@
 [
   {
-    "listing": "/ko/projects.html",
-    "items": []
-  },
-  {
     "listing": "/projects.html",
     "items": [
+      "/projects/advocacy_decisions/index.html",
       "/projects/Spencer/index.html",
       "/projects/chatgpt_metaanalysis/index.html",
       "/projects/client_genAI_use/index.html",
@@ -13,5 +10,9 @@
       "/projects/bereavement/index.html",
       "/projects/LGBTQ+_COVID-19/index.html"
     ]
+  },
+  {
+    "listing": "/ko/projects.html",
+    "items": []
   }
 ]
